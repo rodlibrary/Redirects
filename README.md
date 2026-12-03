@@ -172,7 +172,7 @@ sudo tests/run_apache_test.sh            # same as the apache_test check
 ## Things to know
 
 * **ARKs aren't handled here.** ARKs (NAAN 32498) are minted, matched and resolved in
-  the separate `rodlibrary/Resolver` repository. The ARK files that used to be here
+  the separate [rodlibrary/ARK_Resolver](https://github.com/rodlibrary/ARK_Resolver) repository. The ARK files that used to be here
   (`arks/`, the Mint ARKs and Match ARKs workflows) remain in this repository's
   history, as of commit `34652bd`.
 * **History.** Until November 2026 the redirects lived in the GitLab project
